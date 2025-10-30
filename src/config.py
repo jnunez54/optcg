@@ -1,0 +1,3 @@
+NOTION_API_KEY = ""
+DB_ID = ""
+OPENAI_API_KEY = ""
